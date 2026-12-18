@@ -1,2 +1,5 @@
 packages:
   - '.'
+
+overrides:
+  "nodemon@3.1.14>minimatch": "11.0.13"
